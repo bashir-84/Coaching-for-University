@@ -1,0 +1,374 @@
+
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="راهنمای علمی آشنایی دانشجویان و فارغ‌التحصیلان با کوچینگ، کاربردهای میان‌رشته‌ای، مهارت‌های آینده و منابع معتبر">
+<title>کوچینگ و آینده حرفه‌ای | راهنمای دانشجویان و فارغ‌التحصیلان</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+:root{
+ --navy:#16325A;--navy2:#0E2442;--gold:#E5A323;--gold2:#F4C96A;
+ --ivory:#F7F4ED;--paper:#FFFEFA;--ink:#202A36;--muted:#637083;
+ --line:#E6E0D4;--bluewash:#EAF0F6;--sand:#F5E9CF;--green:#356B60;
+ --shadow:0 18px 55px rgba(18,39,67,.09);--radius:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:"Vazirmatn",Tahoma,sans-serif;line-height:1.95}
+a{color:#1B568B;text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(247,244,237,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(22,50,90,.1)}
+.topbar-in{height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--navy);font-weight:800;letter-spacing:.2px}
+.brand-mark{width:32px;height:32px;border-radius:10px;background:var(--navy);display:grid;place-items:center;color:var(--gold2);font-size:17px}
+.top-actions{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--line);background:var(--paper);color:var(--navy);padding:8px 13px;border-radius:11px;font:600 13px inherit;cursor:pointer}
+.btn.primary{background:var(--navy);color:white;border-color:var(--navy)}
+.hero{padding:58px 0 36px}
+.hero-card{position:relative;overflow:hidden;border-radius:30px;background:linear-gradient(122deg,var(--navy2),var(--navy) 64%,#234875);color:#fff;padding:clamp(28px,5vw,62px);box-shadow:var(--shadow);min-height:410px}
+.hero-card:before,.hero-card:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.13);border-radius:50%;width:430px;height:430px;left:-130px;top:-185px}
+.hero-card:after{width:330px;height:330px;left:-80px;top:-135px;border-color:rgba(229,163,35,.38)}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--gold2);font-size:13px;font-weight:700;letter-spacing:.4px}
+.eyebrow:before{content:"";width:26px;height:3px;background:var(--gold);border-radius:5px}
+.hero h1{font-size:clamp(32px,5vw,58px);line-height:1.35;max-width:760px;margin:22px 0 12px;font-weight:900;position:relative;z-index:1}
+.hero h1 span{color:var(--gold2)}
+.hero-sub{max-width:680px;color:#DCE5F0;font-size:clamp(15px,1.8vw,19px);margin:0 0 26px;position:relative;z-index:1}
+.hero-meta{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:1}
+.pill{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);padding:6px 12px;border-radius:30px;font-size:12px;color:#F5F3EC}
+.hero-art{position:absolute;left:4%;bottom:8%;width:min(32%,300px);opacity:.95}
+.hero-art svg{width:100%;height:auto}
+main{padding-bottom:60px}
+.layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:28px;align-items:start}
+.toc{position:sticky;top:84px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 8px 25px rgba(18,39,67,.04)}
+.toc h3{font-size:15px;color:var(--navy);margin:0 0 10px}
+.toc a{display:block;padding:6px 8px;color:var(--muted);font-size:12.5px;border-radius:8px}
+.toc a:hover{background:var(--bluewash);color:var(--navy);text-decoration:none}
+.content{min-width:0}
+.section{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(22px,3vw,36px);margin-bottom:22px;box-shadow:0 8px 30px rgba(18,39,67,.035);scroll-margin-top:84px}
+.section-head{display:flex;align-items:flex-start;gap:14px;margin-bottom:20px}
+.num{flex:0 0 38px;height:38px;border-radius:12px;background:var(--sand);color:#8A5A00;display:grid;place-items:center;font-weight:900}
+h2{font-size:clamp(21px,2.5vw,29px);color:var(--navy);line-height:1.5;margin:0;font-weight:850}
+h3{font-size:18px;color:var(--navy);margin:24px 0 8px}
+p{margin:8px 0 14px}
+.lead{font-size:17px;color:#3C4B5D}
+.small{font-size:13px;color:var(--muted)}
+.note{border-right:4px solid var(--gold);background:#FBF4E5;padding:14px 17px;border-radius:12px;margin:18px 0}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.card{border:1px solid var(--line);background:#fffefa;border-radius:16px;padding:17px}
+.card.navy{background:var(--navy);color:#fff;border-color:var(--navy)}
+.card.navy h3,.card.navy strong{color:#fff}
+.card h3{margin:0 0 6px;font-size:16px}
+.card p{margin:0;font-size:13px;color:var(--muted)}
+.card.navy p{color:#E0E8F1}
+.kicker{font-size:11px;color:#A16C0C;font-weight:800;letter-spacing:.4px}
+.diagram{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:22px 0}
+.diagram .node{min-width:130px;text-align:center;padding:13px 17px;border:1px solid #D9D3C7;border-radius:13px;background:#fff;color:var(--navy);font-weight:800}
+.diagram .plus{color:var(--gold);font-size:24px;font-weight:900}
+.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.stat{background:var(--bluewash);border-radius:15px;padding:17px;text-align:center}
+.stat b{display:block;color:var(--navy);font-size:clamp(23px,3vw,34px);line-height:1.4}
+.stat span{font-size:12px;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:13px}
+th{background:var(--navy);color:white;text-align:right;padding:11px}
+td{padding:11px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:#FAF8F2}
+.steps{counter-reset:step;display:grid;gap:10px}
+.step{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start;padding:13px;border:1px solid var(--line);border-radius:14px}
+.step:before{counter-increment:step;content:counter(step);width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:var(--navy);color:#fff;font-weight:800}
+.step strong{color:var(--navy)}
+.faq details{border:1px solid var(--line);border-radius:13px;margin:9px 0;background:#fffefa;overflow:hidden}
+.faq summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:700;color:var(--navy);display:flex;align-items:center;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";margin-right:auto;color:#B27B16;font-size:22px;font-weight:400}
+.faq details[open] summary:after{content:"−"}
+.faq .answer{padding:0 16px 16px;color:#536173;font-size:14px}
+.resource-list{display:grid;gap:12px}
+.resource{display:grid;grid-template-columns:42px 1fr auto;gap:13px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:13px}
+.resource-icon{width:42px;height:42px;border-radius:12px;background:var(--bluewash);display:grid;place-items:center;color:var(--navy);font-weight:900}
+.resource strong{display:block;color:var(--navy);font-size:14px}
+.resource small{display:block;color:var(--muted);font-size:12px}
+.resource a{font-size:12px;font-weight:800;white-space:nowrap}
+.contact{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;border-radius:22px;padding:26px}
+.contact h2{color:white}
+.contact p{color:#DCE5F0}
+.contact-columns{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px;direction:rtl}
+.contact-group{border-radius:17px;padding:18px;min-width:0}
+.contact-group.deyhim{background:#F4E8CC;color:var(--navy);border:1px solid #E7D5AE}
+.contact-group.farhad{background:#E8EEF5;color:var(--navy);border:1px solid #D2DDE9}
+.contact-group h3{margin:0 0 4px;font-size:19px;color:var(--navy)}
+.contact-group .group-sub{font-size:11px;color:#687587;margin-bottom:14px}
+.contact-links{display:grid;gap:9px}
+.contact .contact-links a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 13px;border-radius:11px;color:#16325A !important;font-size:13px;font-weight:800;background:#FFFFFF !important;border:1px solid #D5DCE5;box-shadow:0 2px 7px rgba(14,36,66,.05);text-decoration:none;line-height:1.7}
+.contact .contact-links a:hover{background:#F8FAFC !important;border-color:#B8C7D8;text-decoration:none;transform:translateY(-1px)}
+.contact .contact-links a span{font-size:11px;color:#8A5A08 !important;font-weight:700;white-space:nowrap}
+.contact-group.deyhim{background:#F4E8CC;color:#16325A;border:1px solid #E1C98F}
+.contact-group.farhad{background:#E8EEF5;color:#16325A;border:1px solid #BFCFE0}
+.contact-group .group-sub{font-size:12px;color:#526174;margin-bottom:14px}
+.contact a{display:flex;justify-content:space-between;align-items:center;padding:11px 13px;border-radius:12px;border:1px solid rgba(255,255,255,.2);color:#fff;background:rgba(255,255,255,.06);font-size:13px}
+.contact a:hover{background:rgba(255,255,255,.13);text-decoration:none}
+.contact a span{color:var(--gold2);font-size:11px}
+.footer{padding:22px 0 38px;text-align:center;color:var(--muted);font-size:12px}
+.citation{font-size:11px;color:#7A8492}
+hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.toc{position:static}.toc nav{columns:2}.hero-art{opacity:.22;width:48%}.grid3{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.statrow{grid-template-columns:1fr}.resource{grid-template-columns:38px 1fr}.resource>a{grid-column:2}.contact-columns{grid-template-columns:1fr}}
+@media print{
+ @page{size:A4;margin:14mm}
+ body{background:#fff;font-size:11pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .topbar,.toc,.top-actions,.btn{display:none!important}
+ .wrap{width:100%}.hero{padding:0 0 12mm}.hero-card{min-height:0;box-shadow:none;break-inside:avoid}
+ .layout{display:block}.section{box-shadow:none;break-inside:avoid;margin-bottom:8mm;padding:8mm}
+ .faq details{break-inside:avoid}.faq details:not([open]) .answer{display:block}
+ a{color:inherit;text-decoration:underline}
+ .contact{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="wrap topbar-in">
+  <div class="brand"><span class="brand-mark">◈</span><span>راهنمای آشنایی با کوچینگ</span></div>
+  <div class="top-actions">
+   <button class="btn" onclick="window.print()">چاپ / ذخیره PDF</button>
+   <a class="btn primary" href="#resources">منابع مطالعه</a>
+  </div>
+ </div>
+</header>
+
+<div class="wrap hero">
+ <div class="hero-card">
+  <h1>کوچینگ و <span>آینده حرفه‌ای</span></h1>
+  <p class="hero-sub">مفاهیم بنیادین، کاربردهای میان‌رشته‌ای، مهارت‌های آینده و منابع معتبر برای مطالعه بیشتر؛ راهنمایی برای دانشجویان و فارغ‌التحصیلانی که می‌خواهند نسبت خود را با دنیای کوچینگ بهتر بشناسند.</p>
+  <div class="hero-meta">
+   <span class="pill">مفاهیم و مبانی علمی</span><span class="pill">کاربردهای حرفه‌ای</span><span class="pill">بازار و آینده کار</span><span class="pill">منابع بین‌المللی</span>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+   <svg viewBox="0 0 340 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="170" cy="126" r="103" stroke="#F4C96A" stroke-width="1.4" opacity=".42"/>
+    <circle cx="170" cy="126" r="82" stroke="#DCE5F0" stroke-width="1" stroke-dasharray="3 8" opacity=".48"/>
+    <path d="M68 193C83 151 112 132 145 132C178 132 201 151 214 193" stroke="#F4C96A" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M127 105C127 81 145 63 169 63C193 63 211 81 211 105C211 129 193 147 169 147C145 147 127 129 127 105Z" stroke="#F4C96A" stroke-width="2.2"/>
+    <path d="M146 105C146 92 156 82 169 82C182 82 192 92 192 105" stroke="#DCE5F0" stroke-width="2" stroke-linecap="round"/>
+    <path d="M90 73H132C145 73 154 82 154 95V106C154 119 145 128 132 128H119L104 141V128H90C77 128 68 119 68 106V95C68 82 77 73 90 73Z" stroke="#DCE5F0" stroke-width="1.8" opacity=".8"/>
+    <path d="M208 148H248C261 148 270 157 270 170V181C270 194 261 203 248 203H237L222 216V203H208C195 203 186 194 186 181V170C186 157 195 148 208 148Z" stroke="#F4C96A" stroke-width="1.8" opacity=".9"/>
+    <circle cx="104" cy="101" r="3" fill="#F4C96A"/><circle cx="116" cy="101" r="3" fill="#F4C96A"/><circle cx="128" cy="101" r="3" fill="#F4C96A"/>
+    <path d="M207 174H249M207 183H237" stroke="#DCE5F0" stroke-width="1.8" stroke-linecap="round" opacity=".85"/>
+    <circle cx="170" cy="126" r="4" fill="#F4C96A"/>
+   </svg>
+  </div>
+ </div>
+</div>
+
+<main class="wrap">
+<div class="layout">
+<aside class="toc">
+ <h3>در این راهنما</h3>
+ <nav>
+  <a href="#intro">۱. مقدمه</a><a href="#definition">۲. کوچینگ چیست؟</a>
+  <a href="#distinction">۳. تمایز نقش‌ها</a><a href="#roots">۴. ریشه‌های میان‌رشته‌ای</a>
+  <a href="#contexts">۵. حوزه‌های کاربرد</a><a href="#career">۶. سه مسیر حرفه‌ای</a>
+  <a href="#ai">۷. مهارت‌ها در عصر AI</a><a href="#market">۸. بازار جهانی</a>
+  <a href="#practice">۹. تمرین فردی</a><a href="#faq">۱۰. سؤالات متداول</a>
+  <a href="#resources">۱۱. منابع معتبر</a><a href="#contact">۱۲. ارتباط و پیگیری</a>
+ </nav>
+</aside>
+
+<div class="content">
+<section class="section" id="intro">
+ <div class="section-head"><div class="num">۱</div><div><h2>چرا آشنایی با کوچینگ برای دانشگاهیان اهمیت دارد؟</h2><div class="small">از دانش تخصصی تا ظرفیت اثرگذاری حرفه‌ای</div></div></div>
+ <p class="lead">ورود به بازار کار فقط به معنای به‌کارگیری دانشی نیست که در دانشگاه آموخته‌ایم. محیط‌های کاری امروز از افراد می‌خواهند در کنار تخصص، بتوانند مسئله را تحلیل کنند، با دیگران همکاری کنند، در شرایط مبهم تصمیم بگیرند و یادگیری و تغییر را تسهیل کنند.</p>
+ <p>کوچینگ یکی از رویکردهایی است که به توسعه ظرفیت تفکر، یادگیری و اقدام کمک می‌کند. آشنایی با آن برای دانشجویان و فارغ‌التحصیلان می‌تواند دو فایده داشته باشد: نخست، شناخت یک حرفه و حوزه خدماتی در حال توسعه؛ دوم، شناخت مجموعه‌ای از مهارت‌ها و نگرش‌هایی که در بسیاری از نقش‌های حرفه‌ای کاربرد دارند.</p>
+ <div class="note"><strong>نکته محوری:</strong> کوچینگ جایگزین تخصص دانشگاهی نیست. می‌تواند در کنار دانش تخصصی، شیوه تعامل با انسان‌ها و حمایت از فرایند یادگیری، تصمیم‌گیری و تغییر را توسعه دهد.</div>
+</section>
+
+<section class="section" id="definition">
+ <div class="section-head"><div class="num">۲</div><div><h2>کوچینگ چیست؟</h2><div class="small">تعریف، رابطه و فرایند</div></div></div>
+ <p>فدراسیون بین‌المللی کوچینگ (ICF) کوچینگ را مشارکت با مراجع در فرایندی تأمل‌برانگیز و خلاقانه تعریف می‌کند که او را به بیشینه‌کردن ظرفیت‌های شخصی و حرفه‌ای خود ترغیب می‌کند. در این رابطه، کوچ با گوش‌دادن، پرسشگری و همراهی هدفمند، به مراجع کمک می‌کند مسئله را از زوایای تازه ببیند، گزینه‌ها را بررسی کند و برای اقدام تصمیم بگیرد.</p>
+ <div class="diagram">
+  <div class="node">گفت‌وگوی هدفمند</div><span class="plus">+</span>
+  <div class="node">آگاهی و انتخاب</div><span class="plus">+</span>
+  <div class="node">اقدام و یادگیری</div>
+ </div>
+ <div class="grid2">
+  <div class="card"><h3>نقش کوچ</h3><p>ایجاد رابطه حرفه‌ای، گوش‌دادن عمیق، پرسیدن سؤال‌های مؤثر، بازتاب مشاهده‌ها و حمایت از تفکر و اقدام مراجع.</p></div>
+  <div class="card"><h3>نقش مراجع</h3><p>تعیین موضوع و هدف، مشارکت فعال، بررسی گزینه‌ها، انتخاب مسیر و پذیرفتن مسئولیت تصمیم‌ها و اقدام‌ها.</p></div>
+ </div>
+ <p class="citation">منبع: International Coaching Federation, “What Is Coaching?” <a href="https://coachingfederation.org/get-coaching/coaching-for-me/what-is-coaching/" target="_blank" rel="noopener">مشاهده تعریف ICF</a>.</p>
+</section>
+
+<section class="section" id="distinction">
+ <div class="section-head"><div class="num">۳</div><div><h2>کوچینگ چه تفاوتی با مشاوره، منتورینگ و روان‌درمانی دارد؟</h2><div class="small">مرزبندی نقش‌ها برای انتخاب آگاهانه و اخلاقی</div></div></div>
+ <table>
+  <thead><tr><th>رویکرد</th><th>تمرکز اصلی</th><th>نقش متخصص</th></tr></thead>
+  <tbody>
+   <tr><td><strong>کوچینگ</strong><br><span class="small">Coaching</span></td><td>آگاهی، انتخاب، یادگیری و حرکت به‌سوی هدف</td><td>تسهیل تفکر و فرایند؛ نه تصمیم‌گیری به‌جای مراجع</td></tr>
+   <tr><td><strong>مشاوره</strong><br><span class="small">Consulting</span></td><td>تحلیل مسئله و ارائه راهکار تخصصی</td><td>ارائه دانش، تشخیص مسئله در حوزه تخصص و پیشنهاد</td></tr>
+   <tr><td><strong>منتورینگ</strong><br><span class="small">Mentoring</span></td><td>رشد با استفاده از تجربه فرد باتجربه‌تر</td><td>انتقال تجربه، راهنمایی و به‌اشتراک‌گذاری آموخته‌ها</td></tr>
+   <tr><td><strong>روان‌درمانی</strong><br><span class="small">Psychotherapy</span></td><td>ارزیابی و درمان مسائل سلامت روان</td><td>ارزیابی و مداخله درمانی در چارچوب صلاحیت تخصصی</td></tr>
+  </tbody>
+ </table>
+ <div class="note">این نقش‌ها در عمل ممکن است در برخی محیط‌ها کنار هم قرار بگیرند؛ اما یکسان نیستند. تشخیص نیاز مراجع، قرارداد روشن، صلاحیت حرفه‌ای و ارجاع در زمان مناسب ضروری است.</div>
+</section>
+
+<section class="section" id="roots">
+ <div class="section-head"><div class="num">۴</div><div><h2>ریشه‌های میان‌رشته‌ای کوچینگ</h2><div class="small">گفت‌وگوی میان فلسفه، روان‌شناسی، علوم اجتماعی و مدیریت</div></div></div>
+ <p>کوچینگ حرفه‌ای معاصر از یک رشته دانشگاهی واحد پدید نیامده است. شکل‌گیری آن از چند سنت فکری و حوزه کاربردی تأثیر پذیرفته است؛ از جمله رویکرد انسان‌گرایانه در روان‌شناسی، توجه به معنا و انتخاب در فلسفه، پژوهش درباره یادگیری و رفتار، مطالعات رهبری و مدیریت و تجربه‌های توسعه عملکرد در ورزش.</p>
+ <div class="grid3">
+  <div class="card"><div class="kicker">PHILOSOPHY</div><h3>فلسفه</h3><p>معنا، انتخاب، مسئولیت و تأمل درباره زندگی و عمل.</p></div>
+  <div class="card"><div class="kicker">PSYCHOLOGY</div><h3>روان‌شناسی</h3><p>یادگیری، انگیزش، خودآگاهی و تغییر رفتار.</p></div>
+  <div class="card"><div class="kicker">SOCIOLOGY</div><h3>جامعه‌شناسی</h3><p>هویت، روابط، زمینه اجتماعی و پویایی گروه‌ها.</p></div>
+  <div class="card"><div class="kicker">MANAGEMENT</div><h3>مدیریت</h3><p>رهبری، توسعه سازمانی و عملکرد حرفه‌ای.</p></div>
+  <div class="card"><div class="kicker">EDUCATION</div><h3>علوم تربیتی</h3><p>یادگیری بزرگسالان، بازاندیشی و رشد مهارت.</p></div>
+  <div class="card"><div class="kicker">SPORT</div><h3>ورزش</h3><p>هدف‌گذاری، تمرین، بازخورد و عملکرد.</p></div>
+ </div>
+ <p class="small">این‌ها حوزه‌های اثرگذار و مرتبط‌اند؛ نباید آن‌ها را به‌عنوان فهرست رسمی و انحصاری خاستگاه‌های کوچینگ یا ادعای مالکیت یک رشته بر آن تلقی کرد.</p>
+</section>
+
+<section class="section" id="contexts">
+ <div class="section-head"><div class="num">۵</div><div><h2>کوچینگ در چه رشته‌ها و محیط‌هایی کاربرد دارد؟</h2><div class="small">کاربردهای فردی، گروهی، تیمی، سازمانی و جامعه‌محور</div></div></div>
+ <div class="grid2">
+  <div class="card"><h3>مدیریت و کسب‌وکار</h3><p>توسعه رهبری، تصمیم‌گیری، کارآفرینی و گفت‌وگوهای عملکردی.</p></div>
+  <div class="card"><h3>پزشکی و سلامت</h3><p>حمایت از تغییر رفتار و مشارکت مراجع در مراقبت از سلامت؛ در مرز روشن با تشخیص و درمان.</p></div>
+  <div class="card"><h3>روان‌شناسی</h3><p>کاربرد مهارت‌های کوچینگ در حوزه‌های توسعه‌ای و غیر‌درمانیِ مجاز؛ با تفکیک روشن از روان‌درمانی.</p></div>
+  <div class="card"><h3>آموزش و زبان</h3><p>هدف‌گذاری یادگیری، خودراه‌بری، انگیزش و بازاندیشی درباره فرایند یادگیری.</p></div>
+  <div class="card"><h3>حقوق و مذاکره</h3><p>توسعه مهارت‌های گفت‌وگو، مدیریت تعارض و تصمیم‌گیری؛ بدون جایگزینی مشاوره حقوقی.</p></div>
+  <div class="card"><h3>جامعه و گروه‌ها</h3><p>تسهیل مشارکت، گفت‌وگوی جمعی، یادگیری گروهی و اقدام مشترک.</p></div>
+ </div>
+ <div class="note">کاربرد کوچینگ در یک رشته به معنای صلاحیت خودکار برای ارائه هر نوع خدمت در آن رشته نیست. دانش تخصصی، مجوزهای حرفه‌ای و مرزهای قانونی همچنان تعیین‌کننده‌اند.</div>
+</section>
+
+<section class="section" id="career">
+ <div class="section-head"><div class="num">۶</div><div><h2>سه مسیر برای پیوند دادن کوچینگ با آینده حرفه‌ای</h2><div class="small">سه انتخاب متفاوت؛ نه یک مسیر اجباری</div></div></div>
+ <div class="grid3">
+  <div class="card"><div class="kicker">PATH 01</div><h3>مهارت‌های کوچینگ در شغل فعلی</h3><p>استفاده از گوش‌دادن، پرسشگری و تسهیل یادگیری در نقش‌هایی مانند مدیریت، آموزش، پزشکی یا منابع انسانی.</p></div>
+  <div class="card navy"><div class="kicker" style="color:#F4C96A">PATH 02</div><h3>ترکیب تخصص با کوچینگ</h3><p>افزودن رویکرد کوچینگ به یک تخصص موجود و طراحی خدمات مکمل، در محدوده صلاحیت حرفه‌ای.</p></div>
+  <div class="card"><div class="kicker">PATH 03</div><h3>ورود به حرفه کوچینگ</h3><p>طی‌کردن مسیر آموزش ساختاریافته، تمرین، تجربه، بازخورد و احراز الزامات حرفه‌ای مرتبط.</p></div>
+ </div>
+ <p>این مسیرها لزوماً متضاد نیستند. ممکن است فرد ابتدا مهارت‌های کوچینگ را در حرفه خود به کار بگیرد و بعد، در صورت علاقه و احراز صلاحیت، مسیر حرفه‌ای کوچینگ را دنبال کند.</p>
+</section>
+
+<section class="section" id="ai">
+ <div class="section-head"><div class="num">۷</div><div><h2>مهارت انسانی در عصر هوش مصنوعی</h2><div class="small">مزیت رقابتی از ترکیب تخصص، مهارت‌های انسانی و سواد فناوری شکل می‌گیرد</div></div></div>
+ <p class="lead">هوش مصنوعی بخشی از وظایف دانشی و اجرایی را تغییر می‌دهد. در چنین محیطی، اتکا به دانش تخصصیِ ثابت به‌تنهایی ممکن است برای تمایز حرفه‌ای کافی نباشد؛ اما تخصص همچنان پایه قضاوت، تشخیص کیفیت و مسئولیت‌پذیری است.</p>
+ <div class="diagram">
+  <div class="node">تخصص و دانش حوزه</div><span class="plus">+</span>
+  <div class="node">مهارت‌های انسانی</div><span class="plus">+</span>
+  <div class="node">سواد هوش مصنوعی</div>
+ </div>
+ <div class="grid2">
+  <div class="card"><h3>مهارت‌های انسانی</h3><p>گوش‌دادن فعال، همدلی، ارتباط، همکاری، رهبری، تفکر انتقادی و مدیریت تعارض.</p></div>
+  <div class="card"><h3>توانایی کار با AI</h3><p>طرح مسئله، ارزیابی خروجی، تشخیص خطا و سوگیری، حفاظت از داده و استفاده مسئولانه از ابزارها.</p></div>
+ </div>
+ <div class="note"><strong>برداشت از شواهد:</strong> گزارش آینده مشاغل مجمع جهانی اقتصاد، هم‌زمان بر اهمیت مهارت‌های فناورانه و مهارت‌هایی مانند تفکر تحلیلی، تاب‌آوری، رهبری، خلاقیت، همدلی و گوش‌دادن فعال تأکید می‌کند. بنابراین پیام دقیق «مهارت نرم به‌جای تخصص» نیست؛ بلکه «تخصص همراه با مهارت انسانی و سواد فناوری» است.</div>
+ <p class="citation">منبع: World Economic Forum, <em>Future of Jobs Report 2025</em>. <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/3-skills-outlook" target="_blank" rel="noopener">بخش مهارت‌ها</a>.</p>
+</section>
+
+<section class="section" id="market">
+ <div class="section-head"><div class="num">۸</div><div><h2>بازار جهانی کوچینگ؛ چه چیزی را می‌دانیم؟</h2><div class="small">آمار بازار، شواهد پژوهشی و محدودیت‌های تفسیر</div></div></div>
+ <p>مطالعه جهانی کوچینگ ICF در سال ۲۰۲۵ تصویری از اندازه و ویژگی‌های حرفه در سطح بین‌المللی ارائه می‌کند. این مطالعه با بیش از ۱۰ هزار پاسخ از ۱۲۷ کشور انجام شده است.</p>
+ <div class="statrow">
+  <div class="stat"><b>۱۲۲٬۹۷۴</b><span>تعداد برآوردشده کوچ‌پراکتیسین‌ها در جهان</span></div>
+  <div class="stat"><b>$5.34B</b><span>برآورد درآمد سالانه جهانی صنعت کوچینگ</span></div>
+  <div class="stat"><b>۱۰٬۰۳۵</b><span>تعداد پاسخ‌های مطالعه در ۱۲۷ کشور</span></div>
+ </div>
+ <p class="citation">منبع: ICF, <em>2025 Global Coaching Study</em>. <a href="https://coachingfederation.org/resources/research/global-coaching-study/" target="_blank" rel="noopener">صفحه رسمی مطالعه</a>.</p>
+ <div class="note"><strong>تفسیر محتاطانه:</strong> این ارقام برآوردهای جهانی‌اند و نباید به‌عنوان اندازه بازار ایران، فرصت شغلی تضمین‌شده یا درآمد مورد انتظار یک فرد تازه‌وارد تفسیر شوند. بازار محلی، قدرت خرید، زبان، شبکه ارتباطی، تجربه و حوزه تخصصی می‌توانند نتایج متفاوتی ایجاد کنند.</div>
+ <h3>آیا کوچینگ پشتوانه پژوهشی دارد؟</h3>
+ <p>پژوهش درباره اثربخشی کوچینگ در حال گسترش است. یک فراتحلیل در سال ۲۰۲۳، شامل ۳۷ مطالعه کارآزمایی تصادفی و ۲٬۵۲۸ شرکت‌کننده، اثر مثبت کلی کوچینگ محیط کار را در پیامدهای رهبری و فردی گزارش کرد؛ برآورد اثر استاندارد در تحلیل نویسندگان در محدوده متوسط بود. نویسندگان همچنین به احتمال سوگیری انتشار اشاره کرده‌اند؛ بنابراین نتیجه را نباید به همه زمینه‌ها و همه انواع کوچینگ تعمیم داد.</p>
+ <p class="citation">de Haan, E., & Nilsson, V. O. (2023). <em>What Can We Know about the Effectiveness of Coaching? A Meta-Analysis Based Only on Randomized Controlled Trials.</em> Academy of Management Learning & Education. <a href="https://doi.org/10.5465/amle.2022.0107" target="_blank" rel="noopener">DOI: 10.5465/amle.2022.0107</a>.</p>
+</section>
+
+<section class="section" id="practice">
+ <div class="section-head"><div class="num">۹</div><div><h2>تمرین فردی: تخصص من، مسئله من، فرصت من</h2><div class="small">۷ تا ۱۰ دقیقه برای پیوند دادن آموخته‌ها با مسیر شخصی</div></div></div>
+ <p>پاسخ‌ها را کوتاه و صادقانه بنویسید. هدف، پیدا کردن یک پاسخ قطعی نیست؛ هدف، روشن‌تر دیدن پیوند میان دانش، علاقه و مسئله‌های واقعی است.</p>
+ <div class="steps">
+  <div class="step"><div><strong>رشته تحصیلی من چیست؟</strong><br><span class="small">چه دانش و مهارت‌هایی از تحصیل و تجربه‌هایم به دست آورده‌ام؟</span></div></div>
+  <div class="step"><div><strong>چه مسئله‌ای را در افراد، سازمان‌ها یا جامعه می‌بینم؟</strong><br><span class="small">کدام مسئله برایم مهم است و دوست دارم در بهبود آن نقش داشته باشم؟</span></div></div>
+  <div class="step"><div><strong>چه دانش یا مهارتی دارم که می‌تواند مفید باشد؟</strong><br><span class="small">چه چیزی را واقعاً می‌دانم و در چه زمینه‌ای هنوز باید یاد بگیرم؟</span></div></div>
+  <div class="step"><div><strong>یادگیری مهارت‌های کوچینگ چگونه می‌تواند توانایی من را توسعه دهد؟</strong><br><span class="small">کدام مهارت یا شیوه گفت‌وگو می‌تواند به من در این مسیر کمک کند؟</span></div></div>
+ </div>
+ <div class="note">پس از نوشتن پاسخ‌ها، یک اقدام کوچک و واقع‌بینانه برای ادامه یادگیری انتخاب کنید؛ مانند مطالعه یک منبع معتبر، گفت‌وگو با یک متخصص یا تمرین یک مهارت ارتباطی.</div>
+</section>
+
+<section class="section faq" id="faq">
+ <div class="section-head"><div class="num">۱۰</div><div><h2>پرسش‌های متداول درباره کوچینگ</h2><div class="small">پاسخ‌های کوتاه برای پرسش‌های رایج دانشجویان و فارغ‌التحصیلان</div></div></div>
+ <details><summary>کوچینگ دقیقاً چیست و چه کاری انجام می‌دهد؟</summary><div class="answer">کوچینگ فرایندی مشارکتی و هدفمند است که در آن کوچ با گوش‌دادن، پرسشگری و گفت‌وگوی ساختاریافته به مراجع کمک می‌کند موضوع را روشن‌تر ببیند، گزینه‌ها را بررسی کند و برای اقدام تصمیم بگیرد. کوچ به‌جای تصمیم‌گیری به‌جای مراجع، از تفکر و عاملیت او حمایت می‌کند.</div></details>
+ <details><summary>آیا برای ورود به حرفه کوچینگ باید روان‌شناس باشم؟</summary><div class="answer">خیر. کوچینگ به یک رشته دانشگاهی خاص محدود نیست. افراد با پیشینه‌های مختلف می‌توانند این حوزه را مطالعه کنند؛ بااین‌حال، آموزش حرفه‌ای، تمرین، صلاحیت و شناخت مرزهای اخلاقی و قانونی ضروری است. کوچینگ جایگزین روان‌درمانی یا خدمات سلامت روان نیست.</div></details>
+ <details><summary>تفاوت کوچینگ با مشاوره، منتورینگ و روان‌درمانی چیست؟</summary><div class="answer">مشاوره معمولاً بر تحلیل تخصصی و ارائه راهکار تکیه دارد؛ منتورینگ از تجربه فرد باتجربه‌تر برای راهنمایی بهره می‌برد؛ روان‌درمانی در حوزه ارزیابی و درمان سلامت روان قرار می‌گیرد؛ کوچینگ بر گفت‌وگوی مشارکتی، آگاهی، انتخاب و اقدام مراجع تمرکز دارد.</div></details>
+ <details><summary>آیا می‌توانم کوچینگ را با رشته دانشگاهی خودم ترکیب کنم؟</summary><div class="answer">در بسیاری از حوزه‌ها می‌توان از مهارت‌های کوچینگ در کنار تخصص استفاده کرد؛ برای مثال در مدیریت، آموزش، توسعه رهبری یا برخی خدمات سلامت. نوع خدمت باید با دانش، صلاحیت، قوانین و مرزهای حرفه‌ای فرد سازگار باشد.</div></details>
+ <details><summary>آیا برای کوچ شدن باید سابقه کاری زیادی داشته باشم؟</summary><div class="answer">سابقه کاری می‌تواند به شناخت زمینه و مسائل مراجع کمک کند، اما به‌تنهایی صلاحیت کوچینگ ایجاد نمی‌کند. آموزش ساختاریافته، تمرین، بازخورد، خودآگاهی و رعایت اخلاق حرفه‌ای نیز اهمیت دارند.</div></details>
+ <details><summary>چقدر زمان لازم است تا یک کوچ حرفه‌ای شوم؟</summary><div class="answer">زمان واحدی برای همه وجود ندارد. مسیر به برنامه آموزشی، میزان تمرین، تجربه عملی، منتورکوچینگ و الزامات اعتبارنامه یا نهاد حرفه‌ای مورد نظر بستگی دارد. بهتر است به‌جای وعده زمانی ثابت، الزامات رسمی همان مسیر بررسی شود.</div></details>
+ <details><summary>آیا کوچینگ بازار کار و درآمد دارد؟</summary><div class="answer">مطالعه جهانی ICF وجود یک صنعت بین‌المللی و برآورد درآمد آن را نشان می‌دهد؛ اما این آمار به معنی درآمد تضمین‌شده یا تقاضای یکسان در همه کشورها نیست. درآمد فردی به بازار هدف، تجربه، صلاحیت، شبکه ارتباطی، جایگاه‌یابی و کیفیت خدمت وابسته است.</div></details>
+ <details><summary>چطور می‌توانم اولین تجربه عملی خود را به دست بیاورم؟</summary><div class="answer">با تمرین‌های آموزشی ساختاریافته، گفت‌وگوهای تمرینی با رضایت طرفین، دریافت بازخورد از مدرس یا منتور و ثبت بازاندیشی درباره عملکرد می‌توان تجربه یادگیری را آغاز کرد. محرمانگی، رضایت آگاهانه و روشن‌بودن نقش‌ها باید رعایت شوند.</div></details>
+ <details><summary>آیا هوش مصنوعی جای کوچ‌ها را خواهد گرفت؟</summary><div class="answer">هوش مصنوعی می‌تواند در آماده‌سازی، تحلیل و برخی فعالیت‌های پشتیبان نقش داشته باشد؛ اما نتیجه قطعی درباره جایگزینی کامل کوچ‌ها قابل ادعا نیست. توانایی رابطه‌سازی، حضور انسانی، فهم زمینه، قضاوت اخلاقی و مسئولیت‌پذیری همچنان مهم‌اند. کوچ‌ها نیز باید سواد فناوری و استفاده مسئولانه از AI را بیاموزند.</div></details>
+ <details><summary>آیا کوچینگ فقط برای مدیران و صاحبان کسب‌وکار است؟</summary><div class="answer">خیر. کوچینگ در زمینه‌های فردی، شغلی، آموزشی، ورزشی، تیمی، سازمانی و جامعه‌محور به کار می‌رود. هدف، مخاطب و قرارداد هر فرایند باید متناسب با زمینه تعریف شود.</div></details>
+ <details><summary>آیا جلسات کوچینگ فقط حضوری هستند؟</summary><div class="answer">خیر. جلسات می‌توانند حضوری یا آنلاین برگزار شوند. انتخاب قالب به توافق طرفین، دسترسی، محرمانگی، کیفیت ارتباط و نیازهای فرایند بستگی دارد.</div></details>
+ <details><summary>آیا کوچینگ یعنی ارائه راه‌حل به مراجع؟</summary><div class="answer">نه لزوماً. کوچ با پرسشگری و بازتاب به مراجع کمک می‌کند مسئله را بررسی و راه‌حل‌های مناسب خود را پیدا کند. اگر ارائه توصیه تخصصی لازم باشد، باید نقش و قرارداد تغییر کند و صلاحیت ارائه آن توصیه وجود داشته باشد.</div></details>
+ <details><summary>آیا برای فعالیت حرفه‌ای به مدرک یا اعتبارنامه نیاز دارم؟</summary><div class="answer">الزامات به کشور، نوع فعالیت و نهاد حرفه‌ای بستگی دارد. اعتبارنامه‌هایی مانند ACC، PCC و MCC در نظام ICF مسیرهای مشخصی با شرایط آموزشی، تجربه و ارزیابی دارند. گواهی حضور در یک دوره به‌تنهایی معادل اعتبارنامه حرفه‌ای نیست.</div></details>
+ <details><summary>آیا می‌توانم در کنار شغل فعلی کوچینگ انجام دهم؟</summary><div class="answer">ممکن است؛ اما باید تعارض منافع، محرمانگی، قرارداد، صلاحیت و مرز میان نقش‌های مختلف را مدیریت کرد. به‌ویژه زمانی که فرد هم‌زمان مدیر، ارزیاب، درمانگر، مشاور یا کوچ یک نفر است، شفافیت نقش‌ها اهمیت زیادی دارد.</div></details>
+ <details><summary>از کجا یادگیری کوچینگ را شروع کنم؟</summary><div class="answer">از تعریف‌ها و استانداردهای نهادهای حرفه‌ای، شایستگی‌های ICF، اصول اخلاقی و پژوهش‌های داوری‌شده آغاز کنید. سپس یک برنامه آموزشی ساختاریافته را از نظر کیفیت، صلاحیت مدرس، تمرین عملی، بازخورد و انطباق با مسیر حرفه‌ای مورد نظر بررسی کنید.</div></details>
+</section>
+
+<section class="section" id="resources">
+ <div class="section-head"><div class="num">۱۱</div><div><h2>منابع معتبر برای مطالعه بیشتر</h2><div class="small">منابع رسمی، گزارش‌های بازار و پژوهش‌های دانشگاهی</div></div></div>
+ <h3>الف) استانداردها و نهادهای حرفه‌ای</h3>
+ <div class="resource-list">
+  <div class="resource"><div class="resource-icon">ICF</div><div><strong>International Coaching Federation — تعریف کوچینگ</strong><small>آشنایی با ماهیت و فرایند کوچینگ حرفه‌ای</small></div><a href="https://coachingfederation.org/get-coaching/coaching-for-me/what-is-coaching/" target="_blank" rel="noopener">مطالعه ↗</a></div>
+  <div class="resource"><div class="resource-icon">ICF</div><div><strong>ICF Core Competencies 2025</strong><small>چارچوب شایستگی‌های اصلی کوچ‌های حرفه‌ای</small></div><a href="https://coachingfederation.org/credentialing/coaching-competencies/icf-core-competencies/" target="_blank" rel="noopener">مطالعه ↗</a></div>
+  <div class="resource"><div class="resource-icon">ETH</div><div><strong>ICF Code of Ethics</strong><small>نسخه جاری آیین‌نامه اخلاق ICF؛ لازم‌الاجرا از ۱ آوریل ۲۰۲۵</small></div><a href="https://coachingfederation.org/credentialing/coaching-ethics/icf-code-of-ethics/" target="_blank" rel="noopener">مطالعه ↗</a></div>
+  <div class="resource"><div class="resource-icon">EMCC</div><div><strong>EMCC Global — Global Code of Ethics</strong><small>نسخه چهارم کد اخلاق جهانی؛ منتشرشده در دسامبر ۲۰۲۵</small></div><a href="https://globalcodeofethics.org/" target="_blank" rel="noopener">مطالعه ↗</a></div>
+ </div>
+ <h3>ب) گزارش‌های بین‌المللی و بازار</h3>
+ <div class="resource-list">
+  <div class="resource"><div class="resource-icon">2025</div><div><strong>ICF Global Coaching Study 2025</strong><small>اندازه صنعت، ویژگی‌های حرفه و روندهای جهانی؛ روش‌شناسی و خلاصه گزارش</small></div><a href="https://coachingfederation.org/resources/research/global-coaching-study/" target="_blank" rel="noopener">مطالعه ↗</a></div>
+  <div class="resource"><div class="resource-icon">WEF</div><div><strong>World Economic Forum — Future of Jobs Report 2025</strong><small>مهارت‌های موردنیاز امروز و مهارت‌های رو به رشد تا ۲۰۳۰</small></div><a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/" target="_blank" rel="noopener">مطالعه ↗</a></div>
+ </div>
+ <h3>ج) پژوهش‌های دانشگاهی و داوری‌شده</h3>
+ <div class="resource-list">
+  <div class="resource"><div class="resource-icon">DOI</div><div><strong>de Haan & Nilsson (2023) — What Can We Know about the Effectiveness of Coaching?</strong><small>فراتحلیل مبتنی بر کارآزمایی‌های تصادفی؛ Academy of Management Learning & Education</small></div><a href="https://doi.org/10.5465/amle.2022.0107" target="_blank" rel="noopener">مقاله ↗</a></div>
+  <div class="resource"><div class="resource-icon">OA</div><div><strong>Cannon-Bowers et al. (2023) — Workplace Coaching: A Meta-Analysis</strong><small>مرور و فراتحلیل پیامدهای کوچینگ محیط کار؛ Frontiers in Psychology</small></div><a href="https://doi.org/10.3389/fpsyg.2023.1204166" target="_blank" rel="noopener">مقاله ↗</a></div>
+  <div class="resource"><div class="resource-icon">DOI</div><div><strong>Nicolau et al. (2023) — Effects of Executive Coaching</strong><small>فراتحلیل مطالعات کنترل‌شده درباره پیامدهای رفتاری و نگرشی کوچینگ اجرایی</small></div><a href="https://doi.org/10.3389/fpsyg.2023.1089797" target="_blank" rel="noopener">مقاله ↗</a></div>
+ </div>
+ <div class="note"><strong>راهنمای خواندن منابع:</strong> گزارش‌های صنعتی برای شناخت اندازه و روند بازار مفیدند، اما جای پژوهش دانشگاهی درباره اثربخشی را نمی‌گیرند. در مطالعه هر منبع به روش‌شناسی، جامعه مورد بررسی، سال انتشار و محدودیت‌های تعمیم توجه کنید.</div>
+</section>
+
+<section class="section" id="contact">
+ <div class="contact">
+  <div class="eyebrow">پیگیری و ارتباط علمی</div>
+  <h2>ارتباط و دسترسی به فعالیت‌ها</h2>
+  <p>برای پیگیری مطالب تکمیلی، فعالیت‌های علمی و آموزشی مرتبط با کوچینگ یا طرح پرسش‌های مرتبط با این راهنما، می‌توانید از مسیرهای زیر استفاده کنید.</p>
+  <div class="contact-columns">
+   <div class="contact-group deyhim">
+    <h3>دیهیم</h3><div class="group-sub">فعالیت‌ها و مطالب آموزشی مجموعه</div>
+    <div class="contact-links">
+     <a href="https://www.linkedin.com/company/deyhim-leadership/posts/?feedView=all" target="_blank" rel="noopener">LinkedIn دیهیم <span>صفحه سازمانی ↗</span></a>
+     <a href="https://www.instagram.com/deyhim_leadership_lab" target="_blank" rel="noopener">Instagram دیهیم <span>صفحه سازمانی ↗</span></a>
+     <a href="https://t.me/deyhim_leadership" target="_blank" rel="noopener">Telegram دیهیم <span>کانال ↗</span></a>
+    </div>
+   </div>
+   <div class="contact-group farhad">
+    <h3>فرهاد امری</h3><div class="group-sub">پروفایل حرفه‌ای و راه‌های ارتباطی</div>
+    <div class="contact-links">
+     <a href="https://www.linkedin.com/in/bashiramri/" target="_blank" rel="noopener">LinkedIn فرهاد امری <span>پروفایل حرفه‌ای ↗</span></a>
+     <a href="https://www.instagram.com/bashir_amri84/" target="_blank" rel="noopener">Instagram فرهاد امری <span>صفحه شخصی ↗</span></a>
+     <a href="https://t.me/bashiramrii" target="_blank" rel="noopener">Telegram فرهاد امری <span>ارتباط ↗</span></a>
+    </div>
+   </div>
+  </div>
+  <p class="small" style="color:#DCE5F0;margin-top:22px;text-align:center">وب‌سایت دیهیم: <a href="https://deyhimleadership.com" target="_blank" rel="noopener" style="color:#F4C96A;justify-content:center;text-align:center;direction:ltr;font-weight:700">deyhimleadership.com ↗</a></p>
+ </div>
+</section>
+
+<div class="footer">
+ <div>کوچینگ و آینده حرفه‌ای | راهنمای آشنایی دانشجویان و فارغ‌التحصیلان دانشگاهی</div>
+ <div>این راهنما با هدف آشنایی آموزشی تهیه شده است و جایگزین آموزش حرفه‌ای، مشاوره تخصصی یا ارزیابی صلاحیت نیست.</div>
+ <div class="small">منابع و پیوندها ممکن است در طول زمان به‌روزرسانی شوند. تاریخ تدوین: دسامبر ۲۰۲۶</div>
+</div>
+</div>
+</div>
+</main>
+</body>
+</html>
